@@ -18,7 +18,7 @@ Provides basic library functionality
 - [print](https://github.com/levkoposc/JTools/wiki/Documentation#print-method)
 - [println](https://github.com/levkoposc/JTools/wiki/Documentation#println-method)
 - [runOnThread](https://github.com/levkoposc/JTools/wiki/Documentation#runonthread-method)
-- [getThread](https://github.com/levkoposc/JTools/wiki/Documentation#getthread-method]
+- [getThread](https://github.com/levkoposc/JTools/wiki/Documentation#getthread-method)
 
 ### Print method
 `void print(Object object)`
