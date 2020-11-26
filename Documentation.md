@@ -22,6 +22,7 @@ Provides basic library functionality
 
 ### Print method
 `void print(Object object)`
+
 Displays text without hyphenation
 
 **Example:**
@@ -37,6 +38,7 @@ public class Main{
 ```
 ### Println method
 `void println(Object object)`
+
 Displays text with hyphenation
 
 **Example:**
@@ -52,6 +54,7 @@ public class Main{
 ```
 ### RunOnThread method
 `void runOnThread(String name, Runnable runnable)`
+
 Creates a new topic named
 
 **Example:**
@@ -69,7 +72,8 @@ public class Main{
 ```
 ### GetThread method
 `Thread getThread(String name)`
-Creates a new topic named
+
+Returns by name thread created by runOnThread method
 
 **Example:**
 ```
