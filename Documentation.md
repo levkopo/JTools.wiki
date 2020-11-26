@@ -5,8 +5,10 @@ import static com.github.levkoposc.Tools.*;
 ```
 
 ## Available Tool Departments
-- Main Tools
-- File Tools
-- Logs Tools
-- Security Tools
-- Reflection Tools
+- [Main Tools](https://github.com/levkoposc/JTools/wiki/Documentation#main-tools)
+- [File Tools](https://github.com/levkoposc/JTools/wiki/File-Tools)
+- [Logs Tools](https://github.com/levkoposc/JTools/wiki/Logs-Tools)
+- [Security Tools](https://github.com/levkoposc/JTools/wiki/Security-Tools)
+- [Reflection Tools](https://github.com/levkoposc/JTools/wiki/Reflection-Tools)
+
+## Main Tools
