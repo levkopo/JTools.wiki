@@ -1,14 +1,86 @@
-## Quick start
+# Quick start
 To quickly start working with the library, import Tools class with static fields
 ```
 import static com.github.levkoposc.Tools.*;
 ```
 
-## Available Tool Departments
+# Available Tool Departments
 - [Main Tools](https://github.com/levkoposc/JTools/wiki/Documentation#main-tools)
 - [File Tools](https://github.com/levkoposc/JTools/wiki/File-Tools)
 - [Logs Tools](https://github.com/levkoposc/JTools/wiki/Logs-Tools)
 - [Security Tools](https://github.com/levkoposc/JTools/wiki/Security-Tools)
 - [Reflection Tools](https://github.com/levkoposc/JTools/wiki/Reflection-Tools)
 
-## Main Tools
+# Main Tools
+Provides basic library functionality
+
+## Available methods
+- [print](https://github.com/levkoposc/JTools/wiki/Documentation#print-method)
+- [println](https://github.com/levkoposc/JTools/wiki/Documentation#println-method)
+- runOnThread
+- getThread
+
+### Print method
+`void print(Object object)`
+Displays text without hyphenation
+
+**Example:**
+```
+import static com.github.levkoposc.Tools.*;
+
+public class Main{
+
+    public static void main(String[] args) {
+        print("Hello World!");
+    }
+}
+```
+### Println method
+`void println(Object object)`
+Displays text with hyphenation
+
+**Example:**
+```
+import static com.github.levkoposc.Tools.*;
+
+public class Main{
+
+    public static void main(String[] args) {
+        println("Hello World!");
+    }
+}
+```
+### RunOnThread method
+`void runOnThread(String name, Runnable runnable)`
+Creates a new topic named
+
+**Example:**
+```
+import static com.github.levkoposc.Tools.*;
+
+public class Main{
+
+    public static void main(String[] args) {
+        runOnThread("name", ()->{
+            println("Hi!");
+        });
+    }
+}
+```
+### GetThread method
+`Thread getThread(String name)`
+Creates a new topic named
+
+**Example:**
+```
+import static com.github.levkoposc.Tools.*;
+
+public class Main{
+
+    public static void main(String[] args) {
+        runOnThread("name", ()->{
+            println("Hi!");
+        });
+    }
+}
+```
