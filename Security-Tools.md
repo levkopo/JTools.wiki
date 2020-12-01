@@ -1,7 +1,7 @@
 > Added in 0.1
 
 ## Available methods
-- [read](https://github.com/levkoposc/JTools/wiki/Security-Tool#md5-method)
+- [md5](https://github.com/levkoposc/JTools/wiki/Security-Tool#md5-method)
 
 
 ### MD5 method
