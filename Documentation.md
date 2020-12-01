@@ -82,9 +82,11 @@ import static com.github.levkoposc.Tools.*;
 public class Main{
 
     public static void main(String[] args) {
-        runOnThread("name", ()->{
-            println("Hi!");
+       runOnThread("name", ()->{
+            //TODO: Thread code
         });
+
+       Thread thread = getThread("name");
     }
 }
 ```
