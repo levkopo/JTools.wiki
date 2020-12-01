@@ -59,8 +59,9 @@ import static com.github.levkoposc.Tools.*;
 public class Main{
 
     public static void main(String[] args) {
-        if(!file.addToFile("./file.txt", " world!"))
-            println("I can't create file =(");
+        if(!file.isExists("./file.txt"))
+            println("File not exists");
+        else println("File exists");
     }
 }
 ```
