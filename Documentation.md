@@ -90,3 +90,23 @@ public class Main{
     }
 }
 ```
+### Atomic method
+`T atomic(Supplier<T> supplier)`
+
+Swift implementation of the AtomicReference class
+
+**Example:**
+```
+import static com.github.levkoposc.Tools.*;
+
+public class Main{
+
+    public static void main(String[] args) {
+        Object atomic = atomic(()->{
+            Object value = null;
+            //TODO: Your atomic operations
+            return value;
+        });
+    }
+}
+```
