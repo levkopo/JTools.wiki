@@ -21,6 +21,8 @@ Provides basic library functionality
 - [println](https://github.com/levkoposc/JTools/wiki/Documentation#println-method)
 - [runOnThread](https://github.com/levkoposc/JTools/wiki/Documentation#runonthread-method)
 - [getThread](https://github.com/levkoposc/JTools/wiki/Documentation#getthread-method)
+- [atomic](https://github.com/levkoposc/JTools/wiki/Documentation#atomic-method)
+- [array/list](https://github.com/levkoposc/JTools/wiki/Documentation#arraylist-method)
 
 ### Print method
 > Added in 0.1
