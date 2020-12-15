@@ -12,6 +12,8 @@ import static com.github.levkoposc.Tools.*;
 - [Reflection Tools](https://github.com/levkoposc/JTools/wiki/Reflection-Tools)
 
 # Main Tools
+> Added in 0.1
+
 Provides basic library functionality
 
 ## Available methods
@@ -21,6 +23,8 @@ Provides basic library functionality
 - [getThread](https://github.com/levkoposc/JTools/wiki/Documentation#getthread-method)
 
 ### Print method
+> Added in 0.1
+
 `void print(Object object)`
 
 Displays text without hyphenation
@@ -37,6 +41,8 @@ public class Main{
 }
 ```
 ### Println method
+> Added in 0.1
+
 `void println(Object object)`
 
 Displays text with hyphenation
@@ -53,6 +59,8 @@ public class Main{
 }
 ```
 ### RunOnThread method
+> Added in 0.1
+
 `void runOnThread(String name, Runnable runnable)`
 
 Creates a new topic named
@@ -71,6 +79,8 @@ public class Main{
 }
 ```
 ### GetThread method
+> Added in 0.1
+
 `Thread getThread(String name)`
 
 Returns by name thread created by runOnThread method
@@ -91,6 +101,8 @@ public class Main{
 }
 ```
 ### Atomic method
+> Added in 0.3
+
 `T atomic(Supplier<T> supplier)`
 
 Swift implementation of the AtomicReference class
