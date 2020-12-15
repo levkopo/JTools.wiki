@@ -122,3 +122,22 @@ public class Main{
     }
 }
 ```
+### Array/List method
+> Added in 0.3
+
+`T[] array(T... array)`
+`List<T> list(T... list)`
+
+Create a array or list
+**Example:**
+```
+import static com.github.levkoposc.Tools.*;
+
+public class Main{
+
+    public static void main(String[] args) {
+        Object[] array = array(123, "string", 123);
+        List<Object> list = list(123, "string", 123);
+    }
+}
+```
